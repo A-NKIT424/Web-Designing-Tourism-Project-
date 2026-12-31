@@ -1,0 +1,384 @@
+ /* =========================================
+           GLOBAL STYLES & COLOR THEME
+           Saffron (#FF9933), White (#FFFFFF),
+           Green (#138808), Dark Navy (#0b192c)
+        ========================================= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        /* =========================================
+           HEADER & NAVIGATION BAR
+        ========================================= */
+        header {
+            background-color: #0b192c;
+            border-bottom: 4px solid #FF9933;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #FFFFFF;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .logo .saffron { color: #FF9933; }
+        .logo .green { color: #138808; }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #FF9933;
+            color: #0b192c;
+        }
+
+        /* =========================================
+           HERO SECTION
+        ========================================= */
+        .hero {
+            min-height: 78vh;
+            background: linear-gradient(rgba(11, 25, 44, 0.58), rgba(11, 25, 44, 0.58)),
+                        url('https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1600&q=80')
+                        no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #FFFFFF;
+            padding: 30px 20px;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            margin-bottom: 14px;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.65);
+        }
+
+        .hero p {
+            font-size: 19px;
+            max-width: 720px;
+            margin-bottom: 24px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #FF9933;
+            color: #0b192c;
+            padding: 12px 28px;
+            font-size: 17px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 30px;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.3s, background-color 0.3s, color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #138808;
+            color: #FFFFFF;
+            transform: translateY(-3px);
+        }
+
+        /* =========================================
+           SECTIONS & TYPOGRAPHY
+        ========================================= */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px 50px;
+        }
+
+        .page-section {
+            padding-top: 55px;
+            margin-bottom: 25px;
+        }
+
+        .section-banner {
+            background-color: #0b192c;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 28px 20px;
+            border-radius: 10px;
+            border-bottom: 4px solid #138808;
+            margin-bottom: 28px;
+        }
+
+        .section-banner h2 {
+            font-size: 30px;
+            color: #FF9933;
+            margin-bottom: 6px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 30px;
+            color: #0b192c;
+            margin-bottom: 8px;
+        }
+
+        .tricolor-bar {
+            width: 110px;
+            height: 4px;
+            margin: 0 auto 22px;
+            background: linear-gradient(to right, #FF9933 33%, #FFFFFF 33%, #FFFFFF 66%, #138808 66%);
+            border-radius: 2px;
+        }
+
+        .intro-box {
+            background-color: #FFFFFF;
+            padding: 28px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border-left: 6px solid #FF9933;
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        /* =========================================
+           CARD GRIDS (DESTINATIONS & FOOD)
+        ========================================= */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background-color: #FFFFFF;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 205px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 18px;
+        }
+
+        .card-content h3 {
+            color: #0b192c;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .card-content p {
+            color: #555555;
+            font-size: 14.5px;
+        }
+
+        /* =========================================
+           CULTURE & HERITAGE
+        ========================================= */
+        .culture-section {
+            display: flex;
+            align-items: center;
+            gap: 26px;
+            background-color: #FFFFFF;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            margin-bottom: 22px;
+            border-top: 4px solid #138808;
+        }
+
+        .culture-section.reverse {
+            flex-direction: row-reverse;
+            border-top-color: #FF9933;
+        }
+
+        .culture-section img {
+            width: 44%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .culture-text {
+            width: 56%;
+        }
+
+        .culture-text h3 {
+            color: #0b192c;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        /* =========================================
+           GALLERY
+        ========================================= */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 18px;
+        }
+
+        .gallery-item {
+            background-color: #FFFFFF;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.35s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.07);
+        }
+
+        .gallery-caption {
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            color: #0b192c;
+        }
+
+        /* =========================================
+           CONTACT SECTION
+        ========================================= */
+        .contact-container {
+            display: flex;
+            gap: 26px;
+            flex-wrap: wrap;
+        }
+
+        .contact-box,
+        .info-box {
+            flex: 1;
+            min-width: 300px;
+            background-color: #FFFFFF;
+            padding: 28px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-box { border-top: 5px solid #FF9933; }
+        .info-box { border-top: 5px solid #138808; }
+
+        .contact-box h3,
+        .info-box h3 {
+            color: #0b192c;
+            font-size: 22px;
+            margin-bottom: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            color: #0b192c;
+            margin-bottom: 5px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #cccccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .info-item {
+            margin-bottom: 16px;
+        }
+
+        .info-item h4 {
+            color: #138808;
+            margin-bottom: 3px;
+        }
+
+        /* =========================================
+           FOOTER
+        ========================================= */
+        footer {
+            background-color: #0b192c;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 24px 20px;
+            border-top: 4px solid #138808;
+        }
+
+        footer span {
+            color: #FF9933;
+            font-weight: bold;
+        }
+
+        /* =========================================
+           RESPONSIVE DESIGN
+        ========================================= */
+        @media (max-width: 768px) {
+            nav { flex-direction: column; }
+            nav ul { justify-content: center; }
+            .hero h1 { font-size: 32px; }
+            .culture-section,
+            .culture-section.reverse { flex-direction: column; }
+            .culture-section img,
+            .culture-text { width: 100%; }
+        }
